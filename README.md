@@ -1,5 +1,4 @@
 # Code-Challenge-Late-Show
-Late Show API
 Description
 
 The Late Show API is a Flask-based RESTful API that models episodes of The Late Show, guests who appear on the show, and their appearances. The API supports viewing episodes and guests, creating appearances with validations, and deleting episodes with cascading deletes.
